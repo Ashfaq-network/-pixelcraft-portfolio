@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pixelcraft-studio-gamma.vercel.app/sitemap.xml
+Sitemap: https://pixelcraft-studio-app.vercel.app/sitemap.xml
