@@ -12,7 +12,6 @@ const projects = [
     description:
       'A premium jewellery store with editorial product showcases, a frictionless checkout flow and a full admin dashboard — built to convert.',
     link: 'https://jewelinara.com',
-    logo: '/projects/jewel-inara.png',
     tags: ['React', 'Supabase', 'Stripe', 'E-Commerce'],
     year: '2024',
   },
@@ -23,7 +22,6 @@ const projects = [
     description:
       'A modern courier platform with real-time tracking, an online booking system and a responsive experience for delivery management.',
     link: 'https://straightwaycouriers.com',
-    logo: '/projects/straightway-couriers.png',
     tags: ['React', 'Logistics', 'Responsive', 'UI/UX'],
     year: '2024',
   },
@@ -34,9 +32,28 @@ const projects = [
     description:
       'An experimental web application with bold visual design and interactive experiences that push the boundaries of the browser.',
     link: 'https://earthform.vercel.app',
-    logo: '/projects/earthform.png',
     tags: ['React', 'Vite', 'Interactive', 'Creative'],
     year: '2024',
+  },
+  {
+    title: 'Fazal',
+    em: 'Engineering',
+    subtitle: 'Construction & Engineering',
+    description:
+      "A 27-year construction and engineering firm's new digital home — steel structures, civil works and interiors in a fast, fully responsive build.",
+    link: 'https://fazal-engineering.vercel.app/',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Responsive'],
+    year: '2026',
+  },
+  {
+    title: 'Lanka',
+    em: 'Rent',
+    subtitle: 'Rental Marketplace',
+    description:
+      "A modern rental marketplace built around “rent anything, own nothing” — browse, compare and book with a smooth, app-like experience.",
+    link: 'https://lankarent.vercel.app/',
+    tags: ['React', 'Vite', 'Tailwind', 'Marketplace'],
+    year: '2026',
   },
 ];
 
@@ -94,23 +111,16 @@ export default function Projects() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <div className="work-media">
+                <div className="work-head mono">
                   <span className="work-num">00{i + 1}</span>
-                  <img
-                    src={project.logo}
-                    alt={`${project.title} ${project.em ?? ''} preview`}
-                    loading="lazy"
-                  />
+                  <span className="work-sub">{project.subtitle}</span>
+                  <span className="work-year">{project.year}</span>
                 </div>
-                <div className="work-body">
-                  <div className="work-meta mono">
-                    <span>{project.subtitle}</span>
-                    <span>{project.year}</span>
-                  </div>
-                  <h3 className="work-title">
-                    {project.title} {project.em && <em>{project.em}</em>}
-                  </h3>
-                  <p className="work-desc">{project.description}</p>
+                <h3 className="work-title">
+                  {project.title} {project.em && <em>{project.em}</em>}
+                </h3>
+                <p className="work-desc">{project.description}</p>
+                <div className="work-foot">
                   <div className="work-tags">
                     {project.tags.map((tag) => (
                       <span className="work-tag" key={tag}>
