@@ -39,8 +39,8 @@ function App() {
   }, []);
 
   return (
-    <div style={{ background: 'var(--bg-primary)', minHeight: '100vh' }}>
-      <div className="grain-overlay" />
+    <div style={{ background: 'var(--paper)', minHeight: '100vh' }}>
+      <div className="grain" aria-hidden="true" />
       <ScrollProgress />
       <Navbar />
       <Hero />
